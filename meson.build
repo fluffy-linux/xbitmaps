@@ -1,5 +1,5 @@
 project('xbitmaps',
-        version: '1.1.3',
+        version: '1.1.4',
         meson_version: '>= 0.49.0',
         license: 'MIT'
 )
